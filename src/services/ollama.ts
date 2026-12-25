@@ -39,7 +39,7 @@ export async function analyzeTextWithOllama(text: string, model?: string): Promi
       headers: {
         'Content-Type': 'application/json',
       },
-      timeout: 60000,
+      timeout: 120000,
     });
 
     const content = response.data?.message?.content;

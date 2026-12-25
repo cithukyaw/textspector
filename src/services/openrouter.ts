@@ -1,6 +1,6 @@
 /**
  * OpenRouter AI Text Detection Service (Serverless Proxy Client)
- * 
+ *
  * Proxies requests via the backend serverless endpoint POST /api/detect.
  * Does NOT require or send VITE_OPENROUTER_API_KEY from the browser client,
  * keeping the API key completely secure on the backend.
@@ -24,7 +24,7 @@ export async function analyzeTextWithOpenRouter(text: string): Promise<DetectorR
         headers: {
           'Content-Type': 'application/json',
         },
-        timeout: 60000,
+        timeout: 120000,
       }
     );
 
